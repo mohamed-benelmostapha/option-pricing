@@ -5,8 +5,10 @@
 typedef struct pde_config {
 	double pu, qu, pm, qm, pd, qd;
 	double xmin, xmax;
-	int nx, nt;
-	double dx, dt;
+	double tmin, tmax;
+	double jmin, jmax;
+	int nx, nt, nj;
+	double dx, dt, dj;
 } pde_config;
 
 
